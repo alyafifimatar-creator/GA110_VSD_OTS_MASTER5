@@ -1,0 +1,25 @@
+{
+  "ratio": "4:6",
+  "center_distance_mm": 140.0,
+  "length_mm": 250.0,
+  "male": {
+    "lobes": 4,
+    "tip_r_mm": 70.0,
+    "root_r_mm": 42.0,
+    "wrap_deg": 300.0,
+    "lead_mm_per_rev": 300.0,
+    "hand": "right"
+  },
+  "female": {
+    "lobes": 6,
+    "outer_r_mm": 97.92,
+    "root_r_mm": 69.92,
+    "wrap_deg": 200.0,
+    "lead_mm_per_rev": 450.0,
+    "hand": "left",
+    "axis_offset_x_mm": 140.0
+  },
+  "min_gap_mm": 0.0212,
+  "clearance_mm": 0.08,
+  "solidworks_note": "Type Pitch/Height/Revolutions in the Helix/Spiral dialog by hand; do not set via API (Error 438)."
+}
